@@ -1,16 +1,18 @@
-## Hi there 👋
+# Salut, je suis Josaphat KAKPO 👋
 
-<!--
-**kakpojosaphat37-gif/kakpojosaphat37-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technicien en froid et climatisation, diplômé d'un DT en Froid et Climatisation (2026, Bénin), actuellement en première année à l'École Normale Supérieure de l'Enseignement Technique (ENSET) de Lokossa.
 
-Here are some ideas to get you started:
+## Ce qui m'intéresse
+- ❄️ Froid, climatisation et efficacité énergétique
+- 🔌 IoT, Arduino, électronique et domotique
+- 🌱 Énergies renouvelables et génie énergétique
+- 🤖 Intelligence artificielle appliquée à l'énergie et aux langues africaines
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Compétences
+`Arduino` `Électronique` `Domotique` `Systèmes embarqués` `C` `Python` `Analyse de données`
+
+## En ce moment
+- 🎓 Première année à l'ENSET de Lokossa, vers une licence en génie énergétique / génie mécanique
+- 🗣️ Participation à un challenge de données Zindi sur la reconnaissance vocale en langue fon
+
+📍 Lokossa, Bénin
